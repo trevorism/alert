@@ -1,6 +1,6 @@
 runtime: java25
 service: alert
-entrypoint: java -jar alert-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar alert-all.jar
 handlers:
   - url: /.*
     secure: always
